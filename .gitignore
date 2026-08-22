@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+qdrant_data/
+*.sqlite
+*.sqlite3
+.ragas_cache/
+.DS_Store
